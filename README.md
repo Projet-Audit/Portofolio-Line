@@ -35,7 +35,7 @@ gh repo create lineestherkouassi.github.io --public --source=. --push
 ```
 
 Puis sur GitHub : dépôt → **Settings → Pages** → source = branche `main`.
-Le site sera en ligne sur `https://lineestherkouassi.github.io`.
+Le site sera en ligne sur `https://lineestherkouassi.github.io`. # TIA : Le lien est inaccessible hein
 
 ## Remarques
 
