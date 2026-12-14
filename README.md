@@ -36,10 +36,7 @@ gh repo create lineestherkouassi.github.io --public --source=. --push
 
 Puis sur GitHub : dépôt → **Settings → Pages** → source = branche `main`.
 Le site sera en ligne sur `https://lineestherkouassi.github.io`. # TIA : Le lien est inaccessible hein
+Puis sur GitHub : dépôt → **Settings → Pages** → source = branche `line`.
+Le site sera en ligne sur `https://projet-audit.github.io/Portofolio-Line`.
 
-## Remarques
 
-- Le formulaire de contact ouvre le client mail (`mailto:`). Pour un envoi sans client mail,
-  branchez un service gratuit (ex. Formspree).
-- Chargement via CDN : pour un meilleur SEO et de meilleures performances, une version
-  Vite + React + TypeScript (avec build) peut être produite.
